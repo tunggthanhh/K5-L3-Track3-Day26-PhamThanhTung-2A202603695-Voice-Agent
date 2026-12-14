@@ -140,7 +140,9 @@ def load_config(env: Mapping[str, str] | None = None) -> AgentConfig:
     if env is None:
         from dotenv import load_dotenv
 
-        load_dotenv(PROJECT_ROOT / ".env", override=False)
+        # The repository's .env is the selected configuration for this run.
+        # Override inherited shell values so a rotated key is actually used.
+        load_dotenv(PROJECT_ROOT / ".env", override=True)
         env = os.environ
 
     def get(name: str, default: str = "") -> str:
