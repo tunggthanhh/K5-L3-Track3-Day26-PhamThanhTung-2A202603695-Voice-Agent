@@ -13,7 +13,7 @@ Dài 1–2 phút, có đủ: một câu trả lời đúng, một câu ngoài ph
 
 Link video: https://drive.google.com/drive/u/0/folders/1a0lUY4zgPUxD3xThWvXtaLhrR741jQFn
 
-Link trực tiếp đến file trong thư mục: https://drive.google.com/file/d/11BlMUwvcELTwrmGBxyYYXlgzxMOL49XH/view?usp=drive_link
+
 
 Video dài khoảng 1 phút 28 giây và có kênh âm thanh. Trên màn hình có câu hỏi về điều kiện tốt nghiệp (khoảng 20–30 giây), câu ngoài phạm vi về giá vàng (40–50 giây), và sự kiện `botInterrupted` khi người dùng ngắt lời (khoảng 60 giây). Cần đối chiếu câu trả lời với tài liệu học vụ chính thức và kiểm tra link bằng cửa sổ ẩn danh trước khi nộp.
 
