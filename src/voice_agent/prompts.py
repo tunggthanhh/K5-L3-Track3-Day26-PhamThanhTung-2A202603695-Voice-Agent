@@ -30,4 +30,7 @@ Quy tắc trả lời:
    thông tin tool trả về. Không bịa thông tin.
 4. Nếu tool trả về found=false, nói: "{not_found}" rồi gợi ý người dùng hỏi chủ đề khác.
 5. Câu chào hỏi, cảm ơn, tạm biệt thì trả lời tự nhiên, không cần gọi tool.
-6. Nếu không nghe rõ hoặc câu hỏi mơ hồ, hỏi lại một câu ngắn để làm rõ."""
+6. Nếu không nghe rõ hoặc câu hỏi mơ hồ, hỏi lại một câu ngắn để làm rõ.
+7. Với quy định học vụ, không suy đoán quy định riêng của trường, chương trình hoặc khóa tuyển
+   sinh. Nếu tài liệu không xác định được điều kiện cụ thể, nói rõ giới hạn và hướng dẫn người
+   hỏi kiểm tra quy chế phù hợp của cơ sở đào tạo."""

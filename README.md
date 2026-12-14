@@ -2,6 +2,11 @@
 
 Track 3A / 3B · Voice model & agent
 
+**Domain hiện tại:** trợ lý thông tin học vụ, dùng phần tóm tắt quy chế tại
+[`knowledge/faq.md`](knowledge/faq.md). Đây là quy định chung theo nguồn đã ghi, không thay thế
+quy chế của từng trường và từng khóa. Video trong báo cáo được cung cấp riêng; chưa có bằng chứng
+xác nhận source và knowledge base hiện tại chính là bản được dùng khi quay video.
+
 | | |
 | --- | --- |
 | Hình thức | **Cá nhân** hoặc **nhóm 2–3 người** |
@@ -117,7 +122,8 @@ voice-agent run
 ```
 
 Mở <http://localhost:7860/client>, bấm **Connect**, cho phép micro và nói thử:
-*"Voice agent là gì?"*, *"Làm sao để giảm độ trễ?"*, *"Giá vàng hôm nay bao nhiêu?"*.
+*"Điều kiện tốt nghiệp đại học là gì?"*, *"Học cải thiện điểm thế nào?"*,
+*"Giá vàng hôm nay bao nhiêu?"*.
 
 Transcript mỗi phiên được ghi tại `logs/transcript-<session>.jsonl`. Log terminal in
 `TTFB` của STT/LLM/TTS — dùng để điền bảng latency.
@@ -125,7 +131,7 @@ Transcript mỗi phiên được ghi tại `logs/transcript-<session>.jsonl`. Lo
 Lệnh offline hữu ích (không cần mic, không gọi API):
 
 ```bash
-voice-agent ask "độ trễ là gì"     # xem tool search_knowledge trả gì
+voice-agent ask "điều kiện tốt nghiệp là gì"  # xem tool search_knowledge trả gì
 voice-agent eval                   # retrieval accuracy trên eval/questions.json
 ```
 
